@@ -2,64 +2,50 @@ import { Committee, TeamMember, ScheduleDay } from "./types";
 
 export const CONFIG = {
   registrationUrl: "https://docs.google.com/forms/d/e/1FAIpQLSeItiD58WkxK9T5kDm_CIRXALcQLTaXaVmVeVu-UVslkLyf-w/viewform?usp=header",
-  dates: "25th–27th Dec, 2026",
-  day1: "25th Dec",
-  day2: "26th Dec",
-  day3: "27th Dec",
+  dates: "23rd–25th Dec, 2026",
+day1: "23rd Dec",
+day2: "24th Dec",
+day3: "25th Dec",
   fee: "₹1,799",
   deadline: "Dec 20th"
 };
 
 export const COMMITTEES_DATA: Committee[] = [
   {
-    abbr: "UNSC",
+    id: "unsc",
+    acronym: "UNSC",
     name: "United Nations Security Council",
-    tag: "Advanced",
-    agenda: "Addressing the weaponization of Artificial Intelligence in global conflict zones.",
-    desc: "The UN's primary decision-making body on international security. Delegates address shifting conflicts where binding resolutions and veto mechanics dictate outcomes. Requires disciplined research into military doctrine, statecraft, and unilateral foreign policy."
+    description: "A committee focused on international peace, security and diplomacy.",
+    agenda: "AI Weaponization",
   },
   {
-    abbr: "UNHRC",
-    name: "UN Human Rights Council",
-    tag: "Intermediate",
-    agenda: "Protecting digital privacy and freedom of expression in the era of mass surveillance.",
-    desc: "Examines state surveillance, algorithmic tracking, and civil liberties across digital borders. Delegates will debate international monitoring standards, statutory privacy guarantees, and human rights enforcement mechanisms."
+    id: "unw",
+    acronym: "UNW",
+    name: "United Nations Entity for Gender Equality and the Empowerment of Women",
+    description: "A committee dedicated to gender equality, women's rights and empowerment.",
+    agenda: "Agenda to be announced",
   },
   {
-    abbr: "UNGA",
-    name: "UN General Assembly",
-    tag: "Beginner–Intermediate",
-    agenda: "Sustainable urban development: Creating resilient cities for 2050.",
-    desc: "Universal-membership diplomacy where all 193 nations hold equal voting weight. Ideal for mastering multilateral coalition building, bloc voting, and comprehensive treaty language."
+    id: "ipl",
+    acronym: "IPL",
+    name: "Indian Premier League",
+    description: "A simulation of the Indian Premier League, exploring cricket, strategy and franchise dynamics.",
+    agenda: "Agenda to be announced",
   },
   {
-    abbr: "LOK",
-    name: "Lok Sabha",
-    tag: "Intermediate",
-    agenda: "Legislative reforms for the gig economy and worker rights in modern India.",
-    desc: "High-tempo domestic parliamentary debate. Delegates represent Members of Parliament navigating real-time legislative amendments, Zero Hour questions, points of order, and party floor management."
+    id: "lok-sabha",
+    acronym: "LOK SABHA",
+    name: "Lok Sabha + Rajneeti",
+    description: "A parliamentary simulation focused on Indian politics and governance.",
+    agenda: "Agenda to be announced",
   },
   {
-    abbr: "UNCSW",
-    name: "Commission on Status of Women",
-    tag: "All Levels",
-    agenda: "Economic empowerment of women through decentralized finance and technology.",
-    desc: "Focuses on closing structural economic gaps through digital finance, property rights, and micro-lending access, delivering concrete policy recommendations to member states."
-  },
-  {
-    abbr: "G20",
-    name: "Group of Twenty",
-    tag: "Advanced",
-    agenda: "Global debt restructuring and financial stability for emerging economies.",
-    desc: "Consensus-driven economic summit addressing sovereign debt distress, capital liquidity, and supply chain vulnerability across developed and emerging economies."
-  },
-  {
-    abbr: "IP",
+    id: "ip",
+    acronym: "IP",
     name: "International Press",
-    tag: "All Levels",
-    agenda: "Media ethics and reporting in a post-truth world.",
-    desc: "Independent press corps covering committee proceedings in real time. Journalists question delegates during press conferences, publish daily dispatches, and scrutinize bloc negotiations."
-  }
+    description: "A platform for journalism, reporting and media coverage of the conference.",
+    agenda: "Conference coverage",
+  },
 ];
 
 export const TEAM_DATA: TeamMember[] = [
@@ -71,14 +57,16 @@ export const TEAM_DATA: TeamMember[] = [
     bio: "Circuit veteran with over 15 conferences as delegate and chair, overseeing committee curriculum, procedural integrity, and executive board standards.", 
     ig: "#", ln: "#", email: "aarav@cdamun.com" 
   },
-  { 
-    initials: "DG", 
-    name: "Isha Kapoor", 
-    role: "Director General", 
-    image: "https://lh3.googleusercontent.com/aida/AP1WRLuNqHyD51QbaDbLktFlE1G1EIbFS-cCqwyIYZm-BylK8xEkNrQYGhtRVBcrqeV6uueqRF2tt7bLpxBVLAmsVSc7DCfLCf09fAycNWFg9J-xOvYkrBDo8H4-FSsRAKN4aOzfY4eZGIrgGTZmEueWoekQFntmj2P0gNBV65OUw5OT4URs1OEgRX9xN9krO_w5TljaQ2zoxm01nFhlN5c6sHnc3E08df_YSnxUhGMl6zaVYTLzuZaYJ_eRhtg",
-    bio: "Directs conference administration, institutional outreach, and executive secretariat execution for CDA Season 1.", 
-    ig: "#", ln: "#", email: "isha@cdamun.com" 
-  },
+ {
+  initials: "AK",
+  name: "Aditya Kapadia",
+  role: "Director General",
+  image: "/team/aditya-kapadia.jpg",
+  bio: "An accomplished MUN delegate who has won international and national Model United Nations conferences. Invited by the Government of Assam to a youth conference, he brings exceptional debating, public-speaking and diplomatic skills.",
+  ig: "https://www.instagram.com/adkted.exe/",
+  ln: "https://www.linkedin.com/in/aditya-kapadia-a7b044391/",
+  email: ""
+},
   { 
     initials: "AR", 
     name: "Aditya Rajpurohit", 
@@ -130,21 +118,21 @@ export const TEAM_DATA: TeamMember[] = [
     email: "Priyalpriyalnarwani@gamil.com" 
   },
   { 
-    initials: "MV", 
-    name: "Mahika Vyas", 
-    role: "Head of Marketing", 
-    image: "/team/mahika.jpg",
-    bio: "Directs creative design, social media campaigns, campus ambassador programs, and promotional strategy.", 
-    ig: "https://instagram.com/mahikaavyas", 
-    ln: "https://www.linkedin.com/in/mahika-vyas-9829923a2?utm_source=share_via&utm_content=profile&utm_medium=member_ios", 
-    email: "mahikavyas431@gmail.com" 
-  }
+  initials: "PS",
+  name: "Pratham Suarana",
+  role: "Content Head",
+  image: "",
+  bio: "Leads content development and editorial strategy for CDA MUN 2026, contributing to conference communication and digital storytelling.",
+  ig: "#",
+  ln: "#",
+  email: ""
+}
 ];
 
 export const SCHEDULE_DATA: ScheduleDay[] = [
   {
     dayName: "Day 1",
-    dateStr: "25th Dec",
+    dateStr: "23th Dec",
     items: [
       {
         time: "04:00 PM - 05:30 PM",
@@ -165,7 +153,7 @@ export const SCHEDULE_DATA: ScheduleDay[] = [
   },
   {
     dayName: "Day 2",
-    dateStr: "26th Dec",
+    dateStr: "24th Dec",
     items: [
       {
         time: "10:00 AM - 10:30 AM",
@@ -201,7 +189,7 @@ export const SCHEDULE_DATA: ScheduleDay[] = [
   },
   {
     dayName: "Day 3",
-    dateStr: "27th Dec",
+    dateStr: "25th Dec",
     items: [
       {
         time: "10:00 AM - 10:30 AM",
