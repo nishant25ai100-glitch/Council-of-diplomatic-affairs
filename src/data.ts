@@ -12,40 +12,40 @@ day3: "25th Dec",
 
 export const COMMITTEES_DATA: Committee[] = [
   {
-    id: "unsc",
-    acronym: "UNSC",
+    abbr: "UNSC",
     name: "United Nations Security Council",
-    description: "A committee focused on international peace, security and diplomacy.",
+    tag: "Advanced",
     agenda: "AI Weaponization",
+    desc: "A committee focused on international peace, security and diplomacy."
   },
   {
-    id: "unw",
-    acronym: "UNW",
+    abbr: "UNW",
     name: "United Nations Entity for Gender Equality and the Empowerment of Women",
-    description: "A committee dedicated to gender equality, women's rights and empowerment.",
+    tag: "Advanced",
     agenda: "Agenda to be announced",
+    desc: "A committee dedicated to gender equality, women's rights and empowerment."
   },
   {
-    id: "ipl",
-    acronym: "IPL",
+    abbr: "IPL",
     name: "Indian Premier League",
-    description: "A simulation of the Indian Premier League, exploring cricket, strategy and franchise dynamics.",
+    tag: "Advanced",
     agenda: "Agenda to be announced",
+    desc: "A simulation of the Indian Premier League, exploring cricket, strategy and franchise dynamics."
   },
   {
-    id: "lok-sabha",
-    acronym: "LOK SABHA",
+    abbr: "LOK SABHA",
     name: "Lok Sabha + Rajneeti",
-    description: "A parliamentary simulation focused on Indian politics and governance.",
+    tag: "Advanced",
     agenda: "Agenda to be announced",
+    desc: "A parliamentary simulation focused on Indian politics and governance."
   },
   {
-    id: "ip",
-    acronym: "IP",
+    abbr: "IP",
     name: "International Press",
-    description: "A platform for journalism, reporting and media coverage of the conference.",
-    agenda: "Conference coverage",
-  },
+    tag: "Intermediate",
+    agenda: "Conference Coverage",
+    desc: "A platform for journalism, reporting and media coverage of the conference."
+  }
 ];
 
 export const TEAM_DATA: TeamMember[] = [
