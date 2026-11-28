@@ -49,14 +49,7 @@ export const COMMITTEES_DATA: Committee[] = [
 ];
 
 export const TEAM_DATA: TeamMember[] = [
-  { 
-    initials: "SG", 
-    name: "Aarav Mehta", 
-    role: "Secretary General", 
-    image: "https://lh3.googleusercontent.com/aida/AP1WRLuDHxuBVqyCWCSlRoVRR7NjN05cyNTfInFp1jANdI8R_7ph_A533FfSjLqDJaYdb-oghBQxvzOZjJVXGBquLqSXuSTOS2lpM_Vq4zVEalARPRG5WuyAxP4tTu53YC316yTQH2mj2QeYoiPPQGtXeZVNBj1yp6Nd-gcOTyRFWS8OZJl-eQQ2ZeJ5bw9KvC51030NEvu-7CEbr-H8V02OCdqdtmNsmnJAmhd5tTc1Q6ew0pl0_tEr8J8yCnM",
-    bio: "Circuit veteran with over 15 conferences as delegate and chair, overseeing committee curriculum, procedural integrity, and executive board standards.", 
-    ig: "#", ln: "#", email: "aarav@cdamun.com" 
-  },
+  
  {
   initials: "AK",
   name: "Aditya Kapadia",
