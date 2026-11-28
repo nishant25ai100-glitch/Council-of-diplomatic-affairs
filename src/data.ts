@@ -94,7 +94,7 @@ export const TEAM_DATA: TeamMember[] = [
     initials: "NG", 
     name: "Nishant Garg", 
     role: "Head of Technology",
-    image: "/team/nishant.jpg",
+    image: "/team/nishant-new.jpg",
     bio: "Builds and maintains the conference digital infrastructure, registration systems, and live media services.", 
     ig: "https://instagram.com/nishant.__garg", 
     ln: "https://www.linkedin.com/in/nishant-garg9929/?isSelfProfile=true", 
