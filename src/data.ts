@@ -49,7 +49,7 @@ export const COMMITTEES_DATA: Committee[] = [
 ];
 
 export const TEAM_DATA: TeamMember[] = [
-  
+
  {
   initials: "AK",
   name: "Aditya Kapadia",
@@ -110,15 +110,15 @@ export const TEAM_DATA: TeamMember[] = [
     ln: "#", 
     email: "Priyalpriyalnarwani@gamil.com" 
   },
-  { 
+  {
   initials: "PS",
   name: "Pratham Suarana",
   role: "Content Head",
-  image: "",
+  image: "/team/pratham-suarana.jpg",
   bio: "Leads content development and editorial strategy for CDA MUN 2026, contributing to conference communication and digital storytelling.",
-  ig: "#",
+  ig: "https://www.instagram.com/pratham.surana.7/",
   ln: "#",
-  email: ""
+  email: "Prathamsurana750@gmail.com"
 }
 ];
 
