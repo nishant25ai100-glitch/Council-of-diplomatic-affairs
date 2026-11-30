@@ -1,7 +1,7 @@
 import { Committee, TeamMember, ScheduleDay } from "./types";
 
 export const CONFIG = {
-registrationUrl: "https://www.tikxz.com/events/muns/council-of-diplomatic-affairs-model-united-nations/register",
+  registrationUrl: "https://www.tikxz.com/events/muns/council-of-diplomatic-affairs-model-united-nations/register",
   dates: "23rd–25th Dec, 2026",
 day1: "23rd Dec",
 day2: "24th Dec",
