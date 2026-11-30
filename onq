@@ -1,0 +1,9 @@
+[35m.env.example[m[36m:[m[32m1[m[36m:[m# [1;31mGEMINI_API_KEY[m: Required for Gemini AI API calls.
+[35m.env.example[m[36m:[m[32m4[m[36m:[m[1;31mGEMINI_API_KEY[m="MY_[1;31mGEMINI_API_KEY[m"
+[35m.env.example[m[36m:[m[32m6[m[36m:[m# [1;31mAPP_URL[m: The URL where this applet is hosted.
+[35m.env.example[m[36m:[m[32m9[m[36m:[m[1;31mAPP_URL[m="MY_[1;31mAPP_URL[m"
+[35mmetadata.json[m[36m:[m[32m5[m[36m:[m  "majorCapabilities": ["[1;31mMAJOR_CAPABILITY[m_SERVER_SIDE_GEMINI_API"]
+[35mpackage-lock.json[m[36m:[m[32m11[m[36m:[m        "[1;31m@google/genai[m": "^2.4.0",
+[35mpackage-lock.json[m[36m:[m[32m802[m[36m:[m    "node_modules/[1;31m@google/genai[m": {
+[35mpackage-lock.json[m[36m:[m[32m804[m[36m:[m      "resolved": "https://registry.npmjs.org/[1;31m@google/genai[m/-/genai-2.32.0.tgz",
+[35mpackage.json[m[36m:[m[32m14[m[36m:[m    "[1;31m@google/genai[m": "^2.4.0",
