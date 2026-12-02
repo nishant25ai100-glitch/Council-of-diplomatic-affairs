@@ -2,10 +2,10 @@ import { Committee, TeamMember, ScheduleDay } from "./types";
 
 export const CONFIG = {
   registrationUrl: "https://www.tikxz.com/events/muns/council-of-diplomatic-affairs-model-united-nations/register",
-  dates: "23rd–25th Dec, 2026",
-day1: "23rd Dec",
-day2: "24th Dec",
-day3: "25th Dec",
+  dates: "22nd–24th Dec, 2026",
+  day1: "22nd Dec",
+  day2: "23rd Dec",
+  day3: "24th Dec",
   fee: "₹1,799",
   deadline: "Dec 20th"
 };
@@ -125,7 +125,7 @@ export const TEAM_DATA: TeamMember[] = [
 export const SCHEDULE_DATA: ScheduleDay[] = [
   {
     dayName: "Day 1",
-    dateStr: "23th Dec",
+    dateStr: "22th Dec",
     items: [
       {
         time: "04:00 PM - 05:30 PM",
@@ -146,7 +146,7 @@ export const SCHEDULE_DATA: ScheduleDay[] = [
   },
   {
     dayName: "Day 2",
-    dateStr: "24th Dec",
+    dateStr: "23th Dec",
     items: [
       {
         time: "10:00 AM - 10:30 AM",
@@ -182,7 +182,7 @@ export const SCHEDULE_DATA: ScheduleDay[] = [
   },
   {
     dayName: "Day 3",
-    dateStr: "25th Dec",
+    dateStr: "24th Dec",
     items: [
       {
         time: "10:00 AM - 10:30 AM",
